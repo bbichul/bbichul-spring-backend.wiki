@@ -16,7 +16,7 @@ https://bbichul.site/
 * 12/10 - 발표
 
 ###🌲브랜치 관리
-<img src="https://www.notion.so/1-10-1-bb88c421cf03406d8d5c0d8c46503c29#e05600e6505e4b3c98e07d282281faab">
+![](https://images.velog.io/images/gigymi2005/post/292c08ba-a358-4a94-aff2-fcf0dcdc6d56/Untitled%20(1).png)
 
 * 브랜치 명명법
 (브랜치종류)/(브랜치기능명)/(이슈번호)
