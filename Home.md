@@ -15,7 +15,7 @@ https://bbichul.site/
 
 * 12/10 - 발표
 
-###🌲브랜치 관리
+### 🌲브랜치 관리
 ![](https://images.velog.io/images/gigymi2005/post/292c08ba-a358-4a94-aff2-fcf0dcdc6d56/Untitled%20(1).png)
 
 * 브랜치 명명법
