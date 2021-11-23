@@ -14,3 +14,20 @@ https://bbichul.site/
 * 12/8 - 12/9 발표준비 및 에러 수정
 
 * 12/10 - 발표
+
+###🌲브랜치 관리
+<img src="https://www.notion.so/1-10-1-bb88c421cf03406d8d5c0d8c46503c29#e05600e6505e4b3c98e07d282281faab">
+
+* 브랜치 명명법
+(브랜치종류)/(브랜치기능명)/(이슈번호)
+ex) feature/models/47
+
+* 브랜치 
+master : 라이브 서버에 제품으로 출시되는 브랜치. develop : 다음 출시 버전을 대비하여 개발하는 브랜치. 
+feature : 기능 개발 브랜치. develop 브랜치에 들어간다. 
+release : 다음 버전 출시를 준비하는 브랜치. 
+develop 브랜치를 release 브랜치로 옮긴 후 QA, 테스트를 진행하고 master 브랜치로 합친다. 
+hotfix : master 브랜치에서 발생한 버그를 수정하는 브랜치.
+
+
+
