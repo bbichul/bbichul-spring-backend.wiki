@@ -47,3 +47,23 @@
 |개인 목표 설정|PUT|'/goal'|end_date, start_date, goal_hour |end_date, start_date, goal_hour
 |각오 세터|GET|'/resolution'||resolution
 |각오 |PUT|'/resolution'|resolution| resolution
+## 📌 회원가입, 로그인, 탈퇴 기능
+>API 설계 
+ 
+| 기능 | Method | URL | request | response|
+| :----------- | :-----------: | :-----------: | :-----------:  | :-----------: 
+| **회원가입 기능** |**Post** |  **/signup**  | **{username:username,  password:password}**| alert
+| **로그인 기능** | **Post** |   **/login** | **{username:username,  password:password}**|alert
+| **닉네임 중복체크 기능** | **Post** | **/check** |**{"username":username}**|message
+| **회원탈퇴 기능** | **Post** | **/status** |**{"status": true}**|alert
+
+## 📌 메인페이지 기능
+>API 설계  
+
+| 기능 | Method | URL | request | response|
+| :----------- | :-----------: | :-----------: | :-----------:  | :-----------: 
+|**공부시작시 check-in 기능** |**Post** | **/user** | **{"isstudying": true}**|
+| **공부시간 저장 및 check-out 기능** |**Post** | **/time** | **{"study_time":(study_time), "isstudying": false}**|alert
+|**00시 기준 전날, 당일 공부시간 저장**  | **Post** | **/ytime**| **{"study_time":(study_time), "isstudying":false,"yesterday_time":localStorage.getItem("yesterday_study_time")}**|alert
+| **명언 보여주기 기능** |**Get** | **/wise**|**wise**|wise
+
