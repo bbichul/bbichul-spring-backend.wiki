@@ -65,5 +65,5 @@
 |**공부시작시 check-in 기능** |**Post** | **/user** | **{"isstudying": true}**|
 | **공부시간 저장 및 check-out 기능** |**Post** | **/time** | **{"study_time":(study_time), "isstudying": false}**|alert
 |**00시 기준 전날, 당일 공부시간 저장**  | **Post** | **/ytime**| **{"study_time":(study_time), "isstudying":false,"yesterday_time":localStorage.getItem("yesterday_study_time")}**|alert
-| **명언 보여주기 기능** |**Get** | **/wise**|**wise**|wise
+| **명언 보여주기 기능** |**Get** | |**wise**|wise
 
