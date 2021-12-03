@@ -35,3 +35,15 @@
 | 메모 불러오기 | GET | 'calendars/memo?dateData |  | CalendarMemo
 | 달력 추가하기 | POST | 'calendars/option |  |  "캘린더가 추가되었습니다."
 | 달력변경하고 메모가져오기 | GET | 'calendars/option?calendarType |  |   List::CalendarMemo
+
+## 📌 마이페이지 기능
+>API 설계  
+
+| 기능 | Method | URL | request | response |  
+| :----------- | :-----------: | :----------: | :----------: | -----------: |    
+| 일별 공부시간 그래프 | POST | '/line-graph' | year, month | day_list, day_time_list
+| 요일별 공부시간 그래프 | POST | '/bar-graph' | year, month | monday, tuesday,wednesday, thursday, friday, saturday, sunday
+|개인 목표 설정 |GET|'/goal'| | end_date, start_date, goal_hour
+|개인 목표 설정|PUT|'/goal'|end_date, start_date, goal_hour |end_date, start_date, goal_hour
+|각오 세터|GET|'/resolution'||resolution
+|각오 |PUT|'/resolution'|resolution| resolution
