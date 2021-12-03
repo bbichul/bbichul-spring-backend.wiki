@@ -18,6 +18,7 @@
 
 ## 📌 캘린더 일정 기능
 >API 설계
+
 | 기능 | Method | URL | request | response |  
 | :----------- | :-----------: | :----------: | :----------: | -----------: |   
 | 달력 정보 가져오기 | GET | 'calendars/info' |  |  List<UserCalendar> 
