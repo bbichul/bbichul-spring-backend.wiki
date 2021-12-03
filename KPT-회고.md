@@ -156,13 +156,13 @@
 </details>
 
 <details>
-<summary>KPT 회고</summary>
+<summary>2차 스프린트 회고</summary>
 <div markdown="1">
 </div>
 </details>
 
 <details>
-<summary>KPT 회고</summary>
+<summary>3차 스프린트 회고</summary>
 <div markdown="1">
 </div>
 </details>
