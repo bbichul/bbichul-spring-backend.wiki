@@ -30,7 +30,7 @@
 
 | 기능 | Method | URL | request | response |  
 | :----------- | :-----------: | :----------: | :----------: | -----------: |   
-| 달력 정보 가져오기 | GET | 'calendars/info' |  |  List::UserCalendar
+| 달력 정보 가져오기 | GET | 'calendars/infos' |  |  List::UserCalendar
 | 메모 추가하기 | PUT | 'calendars/memo |  |   
 | 메모 불러오기 | GET | 'calendars/memo?date | date=0000Y00M0 | CalendarMemo
 | 달력 추가하기 | POST | 'calendars/option |  |  "캘린더가 추가되었습니다."
