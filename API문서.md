@@ -3,8 +3,8 @@
 ## 📌 팀 페이지 기능 
 >API 설계  
 
-| 기능 | Method | URL | 
-| :--------: | :--------: | :-------: | 
+| 기능 | Method | URL | request | response
+| :--------: | :--------: | :-------: | :--:[
 | 팀 소속 여부 확인 | GET | /teams |  | message |
 | 팀 만들기 | POST | /teams |  | 
 | 팀원 출결 현황 조회 | GET | /teams/status |  | 
