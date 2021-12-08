@@ -23,10 +23,10 @@
 | 기능 | Method | URL | 
 | :----------- | :-----------: | :----------: |
 | 달력 정보 가져오기 | GET | /calendars |  |  List::UserCalendar
-| 메모 추가하기 | PUT | /calendars/memo |  |   
-| 메모 불러오기 | GET | /calendars/memo?date | date=0000Y00M0 | CalendarMemo
+| 메모 추가하기 | PUT | /calendars/calendar/memo |  |   
+| 메모 불러오기 | GET | /calendars/calendar/memo?id&date |id=calendarId&date=0000Y00M0 | CalendarMemo
 | 달력 추가하기 | POST | /calendars/calendar |  |  "캘린더가 추가되었습니다."
-| 달력변경하고 메모가져오기 | GET | /calendars/calendar?idx | idx=calendarId|   List::CalendarMemo
+| 달력변경하고 메모가져오기 | GET | /calendars/calendar?id | id=calendarId|   List::CalendarMemo
 
 ## 📌 마이페이지 기능
 >API 설계  
