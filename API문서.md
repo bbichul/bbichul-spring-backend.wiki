@@ -35,9 +35,9 @@
 | :----------- | :-----------: | :----------: |   
 | 일별 공부시간 그래프 | POST | /users/graphs/day | year, month | day_list, day_time_list
 | 요일별 공부시간 그래프 | POST | /users/graphs/week | year, month | monday, tuesday,wednesday, thursday, friday, saturday, sunday
-|개인 목표 설정 |GET|/users/goal| | end_date, start_date, goal_hour
+|개인 목표 조회 |GET|/users/goal| | end_date, start_date, goal_hour
 |개인 목표 설정|PUT|/users/goal|end_date, start_date, goal_hour |end_date, start_date, goal_hour
-|각오 세터|GET|/users/resolution||resolution
+|각오 조회|GET|/users/resolution||resolution
 |각오 |PUT|/users/resolution|resolution| resolution
 ## 📌 회원가입, 로그인, 탈퇴 기능
 >API 설계 
