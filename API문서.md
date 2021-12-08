@@ -7,14 +7,14 @@
 | :--------: | :--------: | :-------: | 
 | 팀 소속 여부 확인 | GET | /teams |  | message |
 | 팀 만들기 | POST | /teams |  | 
-| 팀원 출결 현황 조회 | GET | /teams/status |  | 
+| 팀원 출결 현황 조회 | GET | /teams/status?teamid={id} |  | 
 | 팀 가입 | POST | /teams/signup | {teamname:invitename} | message |
-| 팀명 조회 | POST | /teams/check | {teamname:teamname} | message |
-| to do list 진행상황 그래프 | POST | /teams/progressbar | | {doneCount:doneCount, percent:percent} |
-| to do list 저장 | POST | /teams/task | {task : task} | teamTask |
-| to do list 가져오기 | GET | /teams/task |  | teamTask |
-| to do list 상태 변경 | PUT | /teams/task | {id:id} |  |
-| to do list 삭제 | DELETE | /teams/task | {id:id} | {doneCount:doneCount, percent:percent} |
+| 팀명 중복 조회 | GET | /teams?teamnaem={teamname} | {teamname:teamname} | message |
+| to do list의 전체 진행상황 그래프 조회 | GET | /teams/task/graph?teamid={id} | | {doneCount:doneCount, percent:percent} |
+| to do list의 task 저장 | POST | /teams/task | {task : task} | teamTask |
+| to do list의 task 조회 | GET | /teams/task |  | teamTask |
+| to do list의 task 상태 변경 | PUT | /teams/task/status | {id:id} |  |
+| to do list의 task 삭제 | DELETE | /teams/task | {id:id} | {doneCount:doneCount, percent:percent} |
  
 
 ## 📌 캘린더 일정 기능
