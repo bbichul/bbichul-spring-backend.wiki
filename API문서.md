@@ -33,8 +33,8 @@
 
 | 기능 | Method | URL | 
 | :----------- | :-----------: | :----------: |   
-| 일별 공부시간 그래프 | GET | /users/graph?year={year}&month={month}&graph=line | year, month | day_list, day_time_list
-| 요일별 공부시간 그래프 | GET |users/graph?year={year}&month={month}&graph=week| year, month | monday, tuesday,wednesday, thursday, friday, saturday, sunday
+| 일별 공부시간 그래프 | POST | /line-graph | year, month | day_list, day_time_list
+| 요일별 공부시간 그래프 | POST | /bar-graph| year, month | monday, tuesday,wednesday, thursday, friday, saturday, sunday
 |개인 목표 조회 |GET|/users/goal| | end_date, start_date, goal_hour
 |개인 목표 설정|PUT|/users/goal|end_date, start_date, goal_hour |end_date, start_date, goal_hour
 |각오 조회|GET|/users/resolution||resolution
